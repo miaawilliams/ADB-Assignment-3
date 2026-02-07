@@ -1,6 +1,6 @@
 {
   "user": "Alex",
-  "metrics": [
+  "metrics": [ 
     {
       "date": "2024-01-01",
       "type": "sleep",
